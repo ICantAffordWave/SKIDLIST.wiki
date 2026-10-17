@@ -1,0 +1,2 @@
+(this requires using a external service. If you don't want to use this, appeal in issues, with the correct tag else you're gonna be ignored.)
+You can appeal in the original forum post (in botsl) or [here.](https://mr-h-media-web-production.up.railway.app/) (this requires you log in/sign up to this service. If something happens to you over there, i do not take responsibility. This is a 3rd party.) You go to Community Posts, then to "skid list appeals". You may appeal over there if you do not have Discord or Github in any way.
